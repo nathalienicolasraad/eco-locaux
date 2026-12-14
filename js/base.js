@@ -121,7 +121,8 @@ async function router() {
   const r = routes().find(([re]) => re.test(chemin)) || routes()[0];
   const m = chemin.match(r[0]) || [];
   dessinerNav(r[1]);
-  const main = $('main');
+  document.querySelectorAll('.voile').forEach((v) => v.remove());
+  const main = $('main'); main.onclick = null;
   main.innerHTML = '<div class="chargement">Chargement…</div>';
   window.scrollTo(0, 0);
   try { await r[2](main, m[1]); }

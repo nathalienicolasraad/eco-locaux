@@ -101,9 +101,10 @@
   .filtres select, .filtres button.btn { width: 100%; font: inherit; font-size: 14px; padding: 9px 10px; border: 1px solid var(--ligne); border-radius: 10px; background: var(--blanc); color: var(--texte); }
   @media (min-width: 960px) { .filtres { grid-template-columns: repeat(5, 1fr); } }
   .ligne .choix { width: 22px; height: 22px; flex: none; accent-color: var(--nuit); }
-  .barre-compo { position: sticky; bottom: 76px; z-index: 4; background: var(--nuit); color: #fff; border-radius: 12px; padding: 10px 12px; display: flex; align-items: center; gap: 10px; margin-top: 10px; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
+  .barre-compo { position: fixed; left: 12px; right: 12px; bottom: calc(72px + env(safe-area-inset-bottom)); max-width: 736px; margin: 0 auto; z-index: 8; background: var(--nuit); color: #fff; border-radius: 12px; padding: 10px 12px; display: flex; align-items: center; gap: 10px; margin-top: 10px; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
   .barre-compo .t { flex: 1; font-size: 14px; }
-  @media (min-width: 960px) { .barre-compo { bottom: 16px; } }
+  @media (min-width: 960px) { .barre-compo { bottom: 20px; left: calc(var(--side) + 32px); right: 32px; max-width: none; } }
+  #zone-compo:not(:empty) { height: 80px; }
   .km { font-size: 12px; font-weight: 600; color: var(--sauge-fonce); white-space: nowrap; }
   .stepper { display: inline-flex; align-items: center; border: 1px solid var(--ligne); border-radius: 999px; overflow: hidden; background: var(--blanc); }
   .stepper button { width: 42px; height: 40px; border: 0; background: transparent; color: var(--nuit); font-size: 20px; }
@@ -258,11 +259,11 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="./js/base.js?v=3.1"></script>
-<script src="./js/journee.js?v=3.1"></script>
-<script src="./js/tournee.js?v=3.1"></script>
-<script src="./js/prospects.js?v=3.1"></script>
-<script src="./js/activite.js?v=3.1"></script>
+<script src="./js/base.js?v=3.2"></script>
+<script src="./js/journee.js?v=3.2"></script>
+<script src="./js/tournee.js?v=3.2"></script>
+<script src="./js/prospects.js?v=3.2"></script>
+<script src="./js/activite.js?v=3.2"></script>
 
 </body>
 </html>
